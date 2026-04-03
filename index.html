@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MY SPACE Interior Design Studio – Premium luxury interior design in Pune. Residential, commercial, modular kitchens, 3D design & turnkey projects. Call +91 9850200311 for a free consultation.">
+<meta name="keywords" content="interior design Pune, luxury interiors Pune, modular kitchen Pune, 3D interior design, commercial interiors Pune, home interior Pune">
+<meta name="author" content="MY SPACE Interior Design Studio">
+<meta property="og:title" content="MY SPACE Interior Design Studio – Luxury Interiors in Pune">
+<meta property="og:description" content="Transform your space into a luxury haven. Premium interior design services in Pune. Free consultation available.">
+<meta property="og:type" content="website">
+<title>MY SPACE Interior Design Studio | Luxury Interiors Pune</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D08A;
+    --gold-dark: #9B7A2F;
+    --black: #0A0A0A;
+    --dark: #111111;
+    --dark2: #1A1A1A;
+    --dark3: #222222;
+    --white: #F5F0E8;
+    --white2: #EDE8DE;
+    --gray: #888880;
+    --gray2: #555550;
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'Poppins', sans-serif;
+    --transition: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --glow: 0 0 40px rgba(201,168,76,0.15);
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  /* Custom Cursor */
+  .cursor {
+    position: fixed;
+    width: 10px; height: 10px;
+    background: var(--gold);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 99999;
+    transition: transform 0.1s ease;
+    mix-blend-mode: difference;
+  }
+  .cursor-ring {
+    position: fixed;
+    width: 36px; height: 36px;
+    border: 1px solid rgba(201,168,76,0.5);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 99998;
+    transition: transform 0.15s ease, width 0.2s ease, height 0.2s ease;
+    transform: translate(-13px, -13px);
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--black); }
+  ::-webkit-scrollbar-thumb { background: var(--gold-dark); border-radius: 2px; }
+
+  /* ─── NAVBAR ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 0 5%;
+    height: 72px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: transparent;
+    transition: background 0.4s var(--transition), backdrop-filter 0.4s;
+  }
+  nav.scrolled {
+    background: rgba(10,10,10,0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+  }
+  .nav-logo {
+    display: flex; flex-direction: column; gap: 0;
+    text-decoration: none;
+  }
+  .nav-logo .logo-main {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    line-height: 1;
+  }
+  .nav-logo .logo-sub {
+    font-family: var(--font-body);
+    font-size: 0.5rem;
+    font-weight: 300;
+    color: var(--gray);
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .nav-links {
+    display: flex; gap: 2.5rem; list-style: none;
+  }
+  .nav-links a {
+    color: var(--white2);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    position: relative;
+    transition: color 0.3s;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute; bottom: -3px; left: 0;
+    width: 0; height: 1px;
+    background: var(--gold);
+    transition: width 0.3s var(--transition);
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 9px 22px;
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+    cursor: none;
+  }
+  .nav-cta:hover {
+    background: var(--gold);
+    color: var(--black);
+  }
+  .hamburger {
+    display: none;
+    flex-direction: column; gap: 5px;
+    cursor: none;
+    background: none; border: none; padding: 4px;
+  }
+  .hamburger span {
+    display: block;
+    width: 24px; height: 1.5px;
+    background: var(--white);
+    transition: transform 0.3s, opacity 0.3s;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  /* Mobile Menu */
+  .mobile-menu {
+    display: none;
+    position: fixed; top: 72px; left: 0; right: 0;
+    background: rgba(10,10,10,0.98);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    padding: 2rem 5%;
+    z-index: 999;
+    transform: translateY(-10px);
+    opacity: 0;
+    transition: transform 0.3s var(--transition), opacity 0.3s;
+  }
+  .mobile-menu.open { transform: translateY(0); opacity: 1; display: block; }
+  .mobile-menu a {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    letter-spacing: 0.05em;
+  }
+  .mobile-menu a:hover { color: var(--gold); }
+
+  /* ─── HERO ─── */
+  #hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex; align-items: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: 
+      linear-gradient(135deg, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.85) 100%),
+      url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1800&q=80') center/cover no-repeat;
+    animation: heroZoom 20s ease-in-out infinite alternate;
+  }
+  @keyframes heroZoom { from { transform: scale(1); } to { transform: scale(1.06); } }
+
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to right, rgba(10,10,10,0.8) 0%, transparent 60%);
+  }
+
+  /* Gold particle lines */
+  .hero-lines {
+    position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+  }
+  .hero-lines::before, .hero-lines::after {
+    content: '';
+    position: absolute;
+    background: linear-gradient(90deg, transparent, rgba(201,168,76,0.15), transparent);
+    height: 1px; width: 100%;
+  }
+  .hero-lines::before { top: 30%; animation: lineSweep 6s ease-in-out infinite; }
+  .hero-lines::after { top: 65%; animation: lineSweep 6s ease-in-out 3s infinite; }
+  @keyframes lineSweep { 0%,100%{opacity:0; transform:translateX(-100%)} 50%{opacity:1; transform:translateX(100%)} }
+
+  .hero-content {
+    position: relative; z-index: 2;
+    padding: 0 5%; max-width: 780px;
+    padding-top: 72px;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    opacity: 0; transform: translateY(20px);
+    animation: fadeUp 0.8s var(--transition) 0.3s forwards;
+  }
+  .hero-tag::before {
+    content: '';
+    display: block; width: 40px; height: 1px; background: var(--gold);
+  }
+  .hero-h1 {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 300;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.5rem;
+    opacity: 0; transform: translateY(30px);
+    animation: fadeUp 1s var(--transition) 0.5s forwards;
+  }
+  .hero-h1 em {
+    font-style: italic;
+    color: var(--gold);
+    display: block;
+  }
+  .hero-sub {
+    font-size: clamp(0.88rem, 1.5vw, 1rem);
+    font-weight: 300;
+    color: rgba(245,240,232,0.7);
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 2.5rem;
+    opacity: 0; transform: translateY(20px);
+    animation: fadeUp 0.8s var(--transition) 0.7s forwards;
+  }
+  .hero-ctas {
+    display: flex; flex-wrap: wrap; gap: 1rem;
+    opacity: 0; transform: translateY(20px);
+    animation: fadeUp 0.8s var(--transition) 0.9s forwards;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 14px 30px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    cursor: none;
+    position: relative; overflow: hidden;
+  }
+  .btn-primary::before {
+    content: '';
+    position: absolute; top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.4s;
+  }
+  .btn-primary:hover::before { left: 100%; }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,168,76,0.35); }
+
+  .btn-whatsapp {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #25D366;
+    color: #fff;
+    padding: 14px 30px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    cursor: none;
+  }
+  .btn-whatsapp:hover { background: #1ab755; transform: translateY(-2px); box-shadow: 0 12px 30px rgba(37,211,102,0.3); }
+
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: transparent;
+    border: 1px solid rgba(245,240,232,0.3);
+    color: var(--white);
+    padding: 13px 28px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: border-color 0.3s, color 0.3s, transform 0.2s;
+    cursor: none;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+
+  /* Hero stats */
+  .hero-stats {
+    position: absolute; bottom: 60px; right: 5%;
+    display: flex; gap: 3rem;
+    z-index: 2;
+    opacity: 0;
+    animation: fadeUp 0.8s var(--transition) 1.2s forwards;
+  }
+  .stat { text-align: center; }
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.62rem;
+    font-weight: 300;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-top: 4px;
+  }
+
+  /* Scroll indicator */
+  .scroll-indicator {
+    position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    z-index: 2; opacity: 0;
+    animation: fadeIn 1s ease 1.5s forwards;
+  }
+  .scroll-indicator span {
+    font-size: 0.6rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gray);
+  }
+  .scroll-line {
+    width: 1px; height: 50px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse { 0%,100%{opacity:0.3; transform:scaleY(1)} 50%{opacity:1; transform:scaleY(0.8)} }
+
+  /* ─── SECTION COMMON ─── */
+  section { padding: 100px 5%; }
+  .section-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+  }
+  .section-tag::before {
+    content: '';
+    display: block; width: 30px; height: 1px; background: var(--gold);
+  }
+  .section-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 300;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+  .section-h2 span { color: var(--gold); font-style: italic; }
+  .section-lead {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.9;
+    max-width: 540px;
+  }
+  .gold-line {
+    width: 60px; height: 1px; background: var(--gold);
+    margin: 1.5rem 0;
+  }
+
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn { to { opacity: 1; } }
+
+  /* Reveal on scroll */
+  .reveal {
+    opacity: 0; transform: translateY(40px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-left {
+    opacity: 0; transform: translateX(-40px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+  .reveal-left.visible { opacity: 1; transform: translateX(0); }
+  .reveal-right {
+    opacity: 0; transform: translateX(40px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+  .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+  /* ─── SERVICES ─── */
+  #services { background: var(--dark); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5px;
+    margin-top: 4rem;
+  }
+  .service-card {
+    background: var(--dark2);
+    padding: 3rem 2.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.4s;
+    cursor: none;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0;
+    width: 3px; height: 0;
+    background: var(--gold);
+    transition: height 0.4s var(--transition);
+  }
+  .service-card:hover::before { height: 100%; }
+  .service-card:hover { background: var(--dark3); }
+  .service-card:hover .service-icon { color: var(--gold); transform: scale(1.1); }
+
+  .service-icon {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    display: block;
+    transition: color 0.3s, transform 0.3s;
+    color: var(--gray2);
+  }
+  .service-num {
+    position: absolute; top: 2rem; right: 2rem;
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 300;
+    color: rgba(201,168,76,0.06);
+    line-height: 1;
+  }
+  .service-title {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    color: var(--white);
+  }
+  .service-desc {
+    font-size: 0.83rem;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+  .service-link {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: gap 0.3s;
+  }
+  .service-link:hover { gap: 14px; }
+
+  /* ─── PORTFOLIO ─── */
+  #portfolio { background: var(--black); }
+  .portfolio-intro {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: end;
+    margin-bottom: 4rem;
+  }
+  .portfolio-filters {
+    display: flex; justify-content: flex-end; align-items: center; gap: 1rem; flex-wrap: wrap;
+  }
+  .filter-btn {
+    background: none; border: 1px solid rgba(255,255,255,0.1);
+    color: var(--gray);
+    padding: 8px 18px;
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: none;
+    transition: border-color 0.3s, color 0.3s;
+  }
+  .filter-btn.active, .filter-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+  .port-item {
+    position: relative; overflow: hidden;
+    background: var(--dark2);
+    cursor: none;
+  }
+  .port-item:nth-child(1) { grid-column: 1/6; grid-row: 1/3; }
+  .port-item:nth-child(2) { grid-column: 6/9; grid-row: 1/2; }
+  .port-item:nth-child(3) { grid-column: 9/13; grid-row: 1/2; }
+  .port-item:nth-child(4) { grid-column: 6/9; grid-row: 2/3; }
+  .port-item:nth-child(5) { grid-column: 9/13; grid-row: 2/3; }
+  .port-item:nth-child(6) { grid-column: 1/5; grid-row: 3/4; }
+  .port-item:nth-child(7) { grid-column: 5/9; grid-row: 3/4; }
+  .port-item:nth-child(8) { grid-column: 9/13; grid-row: 3/4; }
+
+  .port-img {
+    width: 100%; height: 100%; min-height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s var(--transition);
+  }
+  .port-item:nth-child(1) .port-img { min-height: 540px; }
+
+  .port-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(10,10,10,0.9) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.4s;
+    display: flex; align-items: flex-end;
+    padding: 2rem;
+  }
+  .port-item:hover .port-overlay { opacity: 1; }
+  .port-item:hover .port-img { transform: scale(1.06); }
+
+  .port-info {}
+  .port-cat {
+    font-size: 0.62rem; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 4px;
+  }
+  .port-title {
+    font-family: var(--font-display);
+    font-size: 1.2rem; font-weight: 500;
+    color: var(--white);
+  }
+
+  /* ─── WHY CHOOSE US ─── */
+  #why { background: var(--dark); }
+  .why-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center;
+    margin-top: 2rem;
+  }
+  .why-image-wrap {
+    position: relative;
+  }
+  .why-image-wrap img {
+    width: 100%; height: 580px; object-fit: cover;
+    display: block;
+  }
+  .why-image-badge {
+    position: absolute; bottom: -20px; right: -20px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 2rem;
+    text-align: center;
+    min-width: 130px;
+  }
+  .why-image-badge .badge-num {
+    font-family: var(--font-display);
+    font-size: 2.8rem; font-weight: 600; line-height: 1;
+  }
+  .why-image-badge .badge-text {
+    font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em;
+    text-transform: uppercase; margin-top: 4px;
+  }
+  .why-points { display: flex; flex-direction: column; gap: 2rem; margin-top: 2.5rem; }
+  .why-point {
+    display: flex; gap: 1.5rem; align-items: flex-start;
+    padding: 1.5rem;
+    background: var(--dark2);
+    border-left: 2px solid transparent;
+    transition: border-color 0.3s, background 0.3s;
+    cursor: default;
+  }
+  .why-point:hover { border-left-color: var(--gold); background: var(--dark3); }
+  .why-point-icon {
+    flex-shrink: 0;
+    width: 44px; height: 44px;
+    background: rgba(201,168,76,0.1);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    color: var(--gold);
+    transition: background 0.3s;
+  }
+  .why-point:hover .why-point-icon { background: rgba(201,168,76,0.2); }
+  .why-point h4 {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 500;
+    margin-bottom: 0.4rem;
+  }
+  .why-point p { font-size: 0.82rem; font-weight: 300; color: var(--gray); line-height: 1.7; }
+
+  /* ─── PROCESS ─── */
+  #process { background: var(--black); }
+  .process-steps {
+    display: grid; grid-template-columns: repeat(4,1fr);
+    gap: 0; margin-top: 4rem;
+    position: relative;
+  }
+  .process-steps::before {
+    content: '';
+    position: absolute; top: 28px; left: 12.5%; right: 12.5%;
+    height: 1px; background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+  }
+  .process-step {
+    text-align: center; padding: 0 1.5rem;
+  }
+  .step-dot {
+    width: 56px; height: 56px;
+    border: 1px solid var(--gold);
+    background: var(--black);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display);
+    font-size: 1.1rem; font-weight: 500; color: var(--gold);
+    margin: 0 auto 1.5rem;
+    position: relative; z-index: 1;
+    transition: background 0.3s, color 0.3s;
+  }
+  .process-step:hover .step-dot { background: var(--gold); color: var(--black); }
+  .step-title {
+    font-family: var(--font-display);
+    font-size: 1.2rem; font-weight: 500; margin-bottom: 0.5rem;
+  }
+  .step-desc { font-size: 0.8rem; font-weight: 300; color: var(--gray); line-height: 1.8; }
+
+  /* ─── TESTIMONIALS ─── */
+  #testimonials { background: var(--dark); overflow: hidden; }
+  .testimonial-track {
+    display: flex; gap: 1.5rem; margin-top: 4rem;
+    overflow-x: auto; scroll-snap-type: x mandatory;
+    scrollbar-width: none; -ms-overflow-style: none;
+    padding-bottom: 1rem;
+  }
+  .testimonial-track::-webkit-scrollbar { display: none; }
+  .testi-card {
+    flex: 0 0 380px;
+    background: var(--dark2);
+    border: 1px solid rgba(201,168,76,0.1);
+    padding: 2.5rem;
+    scroll-snap-align: start;
+    position: relative;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  .testi-card:hover { border-color: rgba(201,168,76,0.3); box-shadow: var(--glow); }
+  .testi-quote {
+    font-family: var(--font-display);
+    font-size: 5rem; color: rgba(201,168,76,0.15);
+    line-height: 0.5; margin-bottom: 1.5rem;
+  }
+  .testi-text {
+    font-size: 0.87rem; font-weight: 300; color: var(--white2);
+    line-height: 1.85; margin-bottom: 1.8rem;
+    font-style: italic;
+  }
+  .testi-stars { color: var(--gold); font-size: 1rem; margin-bottom: 1rem; letter-spacing: 2px; }
+  .testi-author { display: flex; align-items: center; gap: 1rem; }
+  .testi-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--gold-dark); display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-size: 1.1rem; color: var(--black);
+    font-weight: 600;
+  }
+  .testi-name { font-size: 0.9rem; font-weight: 500; color: var(--white); }
+  .testi-role { font-size: 0.72rem; color: var(--gray); }
+  .testi-nav { display: flex; gap: 0.8rem; margin-top: 2rem; justify-content: flex-end; }
+  .testi-btn {
+    width: 44px; height: 44px; border: 1px solid rgba(201,168,76,0.3);
+    background: none; color: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    cursor: none; font-size: 1rem;
+    transition: background 0.3s, border-color 0.3s;
+  }
+  .testi-btn:hover { background: var(--gold); color: var(--black); border-color: var(--gold); }
+
+  /* ─── CTA BANNER ─── */
+  #cta-banner {
+    background: 
+      linear-gradient(135deg, rgba(10,10,10,0.88) 0%, rgba(20,15,5,0.92) 100%),
+      url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600&q=80') center/cover no-repeat;
+    padding: 100px 5%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  #cta-banner::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 70%);
+  }
+  .cta-banner-content { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+  .cta-urgency {
+    display: inline-block;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold);
+    font-size: 0.68rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase;
+    padding: 6px 18px; margin-bottom: 1.5rem;
+  }
+  .cta-banner-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 300; line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+  .cta-banner-p {
+    font-size: 0.9rem; font-weight: 300; color: var(--gray);
+    line-height: 1.8; margin-bottom: 2.5rem;
+  }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+
+  /* ─── CONTACT ─── */
+  #contact { background: var(--dark); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; margin-top: 4rem;
+  }
+  .contact-info { }
+  .contact-info-item {
+    display: flex; gap: 1.2rem; align-items: flex-start;
+    margin-bottom: 2rem;
+  }
+  .contact-icon {
+    width: 42px; height: 42px; flex-shrink: 0;
+    background: rgba(201,168,76,0.1);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 1rem;
+  }
+  .contact-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gray); margin-bottom: 4px; }
+  .contact-val { font-size: 0.95rem; color: var(--white); font-weight: 400; }
+  .contact-val a { color: var(--white); text-decoration: none; transition: color 0.3s; }
+  .contact-val a:hover { color: var(--gold); }
+  .map-wrap { margin-top: 2rem; }
+  .map-wrap iframe { width: 100%; height: 220px; border: none; filter: grayscale(80%) contrast(1.1); }
+
+  /* Form */
+  .contact-form { }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label {
+    display: block; font-size: 0.68rem; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--gray); margin-bottom: 8px;
+  }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    background: var(--dark2);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: var(--white);
+    padding: 14px 16px;
+    font-family: var(--font-body);
+    font-size: 0.87rem;
+    font-weight: 300;
+    outline: none;
+    transition: border-color 0.3s;
+    resize: vertical;
+    cursor: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--gold);
+  }
+  .form-group input::placeholder, .form-group textarea::placeholder { color: var(--gray2); }
+  .form-group select { appearance: none; }
+  .form-group select option { background: var(--dark2); }
+  .form-submit {
+    width: 100%;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 16px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: none;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    margin-top: 0.5rem;
+  }
+  .form-submit:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 10px 35px rgba(201,168,76,0.3); }
+  .form-msg { margin-top: 1rem; font-size: 0.82rem; }
+  .form-msg.success { color: #4ade80; }
+  .form-msg.error { color: #f87171; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--black);
+    border-top: 1px solid rgba(201,168,76,0.15);
+    padding: 60px 5% 30px;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 3rem; margin-bottom: 3rem;
+  }
+  .footer-brand .logo-main {
+    font-family: var(--font-display);
+    font-size: 1.6rem; font-weight: 600; color: var(--gold);
+    letter-spacing: 0.12em;
+  }
+  .footer-brand .logo-sub {
+    font-size: 0.55rem; font-weight: 300; color: var(--gray);
+    letter-spacing: 0.35em; text-transform: uppercase; margin-top: 2px; display: block;
+  }
+  .footer-brand p {
+    font-size: 0.82rem; font-weight: 300; color: var(--gray);
+    line-height: 1.8; margin-top: 1rem; margin-bottom: 1.5rem;
+  }
+  .footer-social { display: flex; gap: 0.8rem; }
+  .social-btn {
+    width: 36px; height: 36px; border: 1px solid rgba(201,168,76,0.2);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gray); font-size: 0.85rem; text-decoration: none;
+    transition: border-color 0.3s, color 0.3s, background 0.3s;
+    cursor: none;
+  }
+  .social-btn:hover { border-color: var(--gold); color: var(--gold); }
+  .footer-col h5 {
+    font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1.2rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.7rem; }
+  .footer-col ul a {
+    font-size: 0.83rem; font-weight: 300; color: var(--gray);
+    text-decoration: none; transition: color 0.3s;
+  }
+  .footer-col ul a:hover { color: var(--white); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer-bottom p { font-size: 0.75rem; color: var(--gray2); }
+  .footer-bottom a { color: var(--gold); text-decoration: none; }
+
+  /* ─── FLOATING WHATSAPP ─── */
+  .float-wa {
+    position: fixed; bottom: 30px; right: 30px; z-index: 9000;
+    width: 58px; height: 58px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    text-decoration: none;
+    animation: waPulse 2.5s infinite;
+    cursor: none;
+    transition: transform 0.3s;
+  }
+  .float-wa:hover { transform: scale(1.12); }
+  .float-wa svg { width: 28px; height: 28px; }
+  @keyframes waPulse {
+    0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 4px 40px rgba(37,211,102,0.7), 0 0 0 8px rgba(37,211,102,0.1); }
+  }
+  .float-wa-label {
+    position: absolute; right: 68px;
+    background: rgba(10,10,10,0.9);
+    color: var(--white); font-size: 0.78rem; font-weight: 400;
+    padding: 6px 14px; white-space: nowrap;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.3s;
+    border: 1px solid rgba(201,168,76,0.2);
+  }
+  .float-wa:hover .float-wa-label { opacity: 1; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 1100px) {
+    .why-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .why-image-wrap { display: none; }
+    .portfolio-grid {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+    }
+    .port-item { grid-column: auto !important; grid-row: auto !important; }
+    .port-item .port-img { min-height: 220px !important; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+  @media (max-width: 768px) {
+    section { padding: 70px 5%; }
+    .nav-links, .nav-cta { display: none; }
+    .hamburger { display: flex; }
+    .hero-stats { right: 5%; gap: 1.5rem; bottom: 80px; }
+    .stat-num { font-size: 1.6rem; }
+    .portfolio-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+    .portfolio-filters { justify-content: flex-start; }
+    .portfolio-grid { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .process-steps::before { display: none; }
+    .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+    .why-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .hero-h1 { font-size: 2.4rem; }
+    .hero-ctas { flex-direction: column; }
+    .hero-ctas a { text-align: center; justify-content: center; }
+    .hero-stats { display: none; }
+    .process-steps { grid-template-columns: 1fr; }
+    .testi-card { flex: 0 0 300px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/919850200311?text=Hi!%20I%20am%20interested%20in%20your%20interior%20design%20services.%20Please%20share%20details." target="_blank" class="float-wa" aria-label="Chat on WhatsApp">
+  <span class="float-wa-label">Chat with us</span>
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.003 3C9.376 3 4 8.373 4 14.997c0 2.198.607 4.322 1.758 6.163L4 29l8.085-1.726A13.002 13.002 0 0016.003 28C22.63 28 28 22.624 28 15.997 28 9.373 22.63 3 16.003 3zm6.44 17.898c-.27.758-1.584 1.448-2.157 1.54-.558.089-1.259.126-2.033-.127-.47-.153-1.072-.356-1.838-.697-3.235-1.397-5.347-4.614-5.508-4.828-.162-.214-1.317-1.752-1.317-3.342 0-1.59.835-2.373 1.13-2.696.297-.322.647-.403.863-.403.216 0 .432.002.62.01.199.009.467-.075.73.558.27.648.918 2.238.999 2.4.08.162.134.351.027.566-.108.215-.162.35-.324.538-.162.188-.34.42-.486.564-.162.162-.33.338-.143.663.189.324.838 1.382 1.8 2.24 1.238 1.103 2.28 1.445 2.604 1.607.324.162.513.135.702-.081.189-.215.81-.945 1.026-1.27.215-.323.43-.269.728-.161.297.108 1.886.888 2.21 1.05.323.162.539.242.62.376.08.135.08.78-.189 1.538z"/>
+  </svg>
+</a>
+
+<!-- ─── NAVBAR ─── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <span class="logo-main">MY SPACE</span>
+    <span class="logo-sub">Interior Design Studio</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:+919850200311" class="nav-cta">📞 Call Now</a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#portfolio" onclick="closeMobileMenu()">Portfolio</a>
+  <a href="#why" onclick="closeMobileMenu()">About Us</a>
+  <a href="#testimonials" onclick="closeMobileMenu()">Reviews</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  <a href="tel:+919850200311" style="color:var(--gold); margin-top:0.5rem;">📞 +91 9850200311</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-lines"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Pune's Premier Interior Studio</div>
+    <h1 class="hero-h1">
+      Where Spaces
+      <em>Tell Your Story</em>
+    </h1>
+    <p class="hero-sub">Transforming homes & offices across Pune into extraordinary spaces that reflect your personality. Award-winning design. On-time delivery. Budget-friendly luxury.</p>
+    <div class="hero-ctas">
+      <a href="tel:+919850200311" class="btn-primary">
+        <span>📞</span> Call Now
+      </a>
+      <a href="https://wa.me/919850200311?text=Hi!%20I%20would%20like%20a%20free%20consultation%20for%20interior%20design." target="_blank" class="btn-whatsapp">
+        <span>💬</span> WhatsApp Us
+      </a>
+      <a href="#contact" class="btn-outline">
+        Free Consultation →
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">500+</div>
+      <div class="stat-label">Projects Done</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">10+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">98%</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ─── SERVICES ─── -->
+<section id="services">
+  <div class="reveal">
+    <div class="section-tag">What We Offer</div>
+    <h2 class="section-h2">Crafting <span>Bespoke</span><br>Interior Experiences</h2>
+    <div class="gold-line"></div>
+    <p class="section-lead">From concept to completion, we design spaces that are as functional as they are beautiful — tailored precisely to your vision and lifestyle.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <span class="service-num">01</span>
+      <span class="service-icon">🏠</span>
+      <h3 class="service-title">Residential Interiors</h3>
+      <p class="service-desc">Complete home transformation — living rooms, bedrooms, bathrooms & more. We create spaces that feel luxurious yet deeply personal and liveable.</p>
+      <a href="#contact" class="service-link">Explore →</a>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.1s">
+      <span class="service-num">02</span>
+      <span class="service-icon">🏢</span>
+      <h3 class="service-title">Commercial Interiors</h3>
+      <p class="service-desc">Offices, showrooms, retail stores & hospitality spaces. We design commercial environments that impress clients and boost productivity.</p>
+      <a href="#contact" class="service-link">Explore →</a>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.2s">
+      <span class="service-num">03</span>
+      <span class="service-icon">🍳</span>
+      <h3 class="service-title">Modular Kitchen</h3>
+      <p class="service-desc">Custom modular kitchens built for Indian cooking — maximized storage, premium finishes, and ergonomic layouts that make cooking a joy.</p>
+      <a href="#contact" class="service-link">Explore →</a>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.3s">
+      <span class="service-num">04</span>
+      <span class="service-icon">🎨</span>
+      <h3 class="service-title">3D Visualisation</h3>
+      <p class="service-desc">See your dream space before a single nail is hammered. Photorealistic 3D renders let you experience every detail with complete confidence.</p>
+      <a href="#contact" class="service-link">Explore →</a>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.4s">
+      <span class="service-num">05</span>
+      <span class="service-icon">🔑</span>
+      <h3 class="service-title">Turnkey Projects</h3>
+      <p class="service-desc">Hand over your keys and receive a finished masterpiece. We handle design, procurement, execution & handover — completely stress-free for you.</p>
+      <a href="#contact" class="service-link">Explore →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PORTFOLIO ─── -->
+<section id="portfolio">
+  <div class="portfolio-intro">
+    <div class="reveal-left">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-h2">Spaces We've<br><span>Transformed</span></h2>
+      <div class="gold-line"></div>
+      <p class="section-lead">Each project is a unique story. Browse a selection of our most celebrated transformations across Pune.</p>
+    </div>
+    <div class="portfolio-filters reveal-right">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Residential</button>
+      <button class="filter-btn">Commercial</button>
+      <button class="filter-btn">Kitchen</button>
+    </div>
+  </div>
+
+  <div class="portfolio-grid reveal">
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80" alt="Modern Living Room Design Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Residential</div>
+          <div class="port-title">Modern Luxury Living</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Modular Kitchen Design Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Kitchen</div>
+          <div class="port-title">Italian Modular Kitchen</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="Corporate Office Interior Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Commercial</div>
+          <div class="port-title">Corporate HQ Office</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=80" alt="Luxury Bedroom Interior Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Residential</div>
+          <div class="port-title">Master Bedroom Suite</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80" alt="Luxury Interior Design Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Residential</div>
+          <div class="port-title">Premium Flat Interior</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=600&q=80" alt="Dining Room Design Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Residential</div>
+          <div class="port-title">Elegant Dining Space</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=600&q=80" alt="Bathroom Interior Design Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Residential</div>
+          <div class="port-title">Spa-inspired Bathroom</div>
+        </div>
+      </div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=600&q=80" alt="Office Interior Design Pune" class="port-img" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-info">
+          <div class="port-cat">Commercial</div>
+          <div class="port-title">Boutique Office Space</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY CHOOSE US ─── -->
+<section id="why">
+  <div class="why-grid">
+    <div class="why-image-wrap reveal-left">
+      <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=900&q=80" alt="MY SPACE Interior Design Studio Pune" loading="lazy">
+      <div class="why-image-badge">
+        <div class="badge-num">10+</div>
+        <div class="badge-text">Years of Excellence</div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <div class="section-tag">Why MY SPACE</div>
+      <h2 class="section-h2">The <span>Standard</span><br>You Deserve</h2>
+      <div class="gold-line"></div>
+      <p class="section-lead">We've turned 500+ spaces into dream realities across Pune. Here's why clients trust us with their most important investment.</p>
+      <div class="why-points">
+        <div class="why-point">
+          <div class="why-point-icon">🏆</div>
+          <div>
+            <h4>10+ Years of Proven Excellence</h4>
+            <p>Over a decade of delivering world-class interiors in Pune. Our portfolio speaks louder than words — 500+ completed projects across residential and commercial spaces.</p>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-icon">⏰</div>
+          <div>
+            <h4>On-Time Delivery — Always</h4>
+            <p>We understand that delays cost money and cause stress. Our structured project management ensures your space is ready exactly when promised, without compromise.</p>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-icon">💰</div>
+          <div>
+            <h4>Budget-Friendly Luxury</h4>
+            <p>Luxury doesn't have to mean unaffordable. We source premium materials at competitive prices and offer flexible payment options without cutting corners on quality.</p>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-icon">✅</div>
+          <div>
+            <h4>End-to-End Turnkey Service</h4>
+            <p>From the first sketch to the final installation, we handle everything — design, procurement, civil work, furniture & décor. One team, zero headaches.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROCESS ─── -->
+<section id="process">
+  <div style="text-align:center" class="reveal">
+    <div class="section-tag" style="justify-content:center">How It Works</div>
+    <h2 class="section-h2" style="text-align:center">Your Journey to a<br><span>Dream Space</span></h2>
+    <div class="gold-line" style="margin:1.5rem auto"></div>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal" style="transition-delay:0s">
+      <div class="step-dot">01</div>
+      <div class="step-title">Free Consultation</div>
+      <p class="step-desc">We begin with a detailed discussion to understand your vision, lifestyle, timeline, and budget. No obligations.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.15s">
+      <div class="step-dot">02</div>
+      <div class="step-title">3D Design & Concept</div>
+      <p class="step-desc">Our designers create photorealistic 3D visualisations so you can see and approve every element before execution.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.3s">
+      <div class="step-dot">03</div>
+      <div class="step-title">Execution & Build</div>
+      <p class="step-desc">Our expert craftsmen and project managers bring the design to life with precision, quality, and strict timelines.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.45s">
+      <div class="step-dot">04</div>
+      <div class="step-title">Handover & Support</div>
+      <p class="step-desc">We do a thorough quality check, clean your new space, and hand over the keys. Plus after-service support included.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section id="testimonials">
+  <div class="reveal">
+    <div class="section-tag">Client Stories</div>
+    <h2 class="section-h2">What Our <span>Clients</span> Say</h2>
+    <div class="gold-line"></div>
+    <p class="section-lead">Real people, real transformations. Don't just take our word for it — hear from homeowners across Pune.</p>
+  </div>
+  <div class="testimonial-track" id="testiTrack">
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">MY SPACE completely transformed our 3BHK flat in Kondhwa. The team understood our exact vision and delivered a space that is beyond our expectations. The 3D visualisation really helped us see everything clearly before work began.</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-author">
+        <div class="testi-avatar">R</div>
+        <div>
+          <div class="testi-name">Rahul & Priya Sharma</div>
+          <div class="testi-role">3BHK Residential, Kondhwa</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">Excellent work on our office interior. The team was professional, timely, and delivered exactly what we wanted. Our employees love the new workspace and clients are always impressed when they visit. Highly recommend MY SPACE!</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-author">
+        <div class="testi-avatar">A</div>
+        <div>
+          <div class="testi-name">Anurag Patil</div>
+          <div class="testi-role">Commercial Office, Hadapsar</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">The modular kitchen they designed for us is absolutely stunning and incredibly functional for Indian cooking. Smart storage everywhere, beautiful finish, and it was completed on time. Best decision we made for our new home.</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-author">
+        <div class="testi-avatar">S</div>
+        <div>
+          <div class="testi-name">Snehal Kulkarni</div>
+          <div class="testi-role">Modular Kitchen, Wanowrie</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">I was skeptical about turnkey projects but MY SPACE made it truly stress-free. They handled every single detail from flooring to furniture. The quality is premium but the pricing was surprisingly transparent and fair. 10/10!</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-author">
+        <div class="testi-avatar">V</div>
+        <div>
+          <div class="testi-name">Vijay Mehta</div>
+          <div class="testi-role">Turnkey Project, Baner</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">From the first meeting to final handover, the experience was exceptional. The designers listened to every detail and created a master bedroom that feels like a luxury hotel suite. My family cannot stop complimenting our new home!</p>
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-author">
+        <div class="testi-avatar">N</div>
+        <div>
+          <div class="testi-name">Neha Joshi</div>
+          <div class="testi-role">2BHK Full Home, Aundh</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="testi-nav">
+    <button class="testi-btn" id="testiPrev" aria-label="Previous">←</button>
+    <button class="testi-btn" id="testiNext" aria-label="Next">→</button>
+  </div>
+</section>
+
+<!-- ─── CTA BANNER ─── -->
+<section id="cta-banner">
+  <div class="cta-banner-content reveal">
+    <div class="cta-urgency">⚡ Limited Consultation Slots This Month</div>
+    <h2 class="cta-banner-h2">Ready to Transform<br>Your <em style="color:var(--gold);font-style:italic">Dream Space?</em></h2>
+    <p class="cta-banner-p">Join 500+ happy homeowners across Pune who trusted MY SPACE to create their perfect interiors. Book your free consultation today — slots are filling up fast!</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/919850200311?text=Hi!%20I%20want%20to%20book%20a%20free%20consultation%20for%20my%20interior%20design%20project." target="_blank" class="btn-whatsapp">
+        💬 WhatsApp for Free Consult
+      </a>
+      <a href="tel:+919850200311" class="btn-primary">
+        📞 Call +91 98502 00311
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-h2">Start Your <span>Journey</span> Today</h2>
+    <div class="gold-line"></div>
+    <p class="section-lead">Fill in the form below and our design consultant will get in touch within 2 hours. Free consultation, no obligations.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal-left">
+      <div class="contact-info-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-label">Phone / WhatsApp</div>
+          <div class="contact-val"><a href="tel:+919850200311">+91 98502 00311</a></div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-label">Studio Address</div>
+          <div class="contact-val">Office No: 319, Ultima Business Center,<br>Kondhwa Budruk, Pune, Maharashtra</div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <div class="contact-label">Working Hours</div>
+          <div class="contact-val">Mon – Sat: 10:00 AM – 7:00 PM<br>Sunday: By Appointment</div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.7019406879397!2d73.88097431490233!3d18.46453598746124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2ebbe6c43e3e7%3A0x8a3dbd282d52e2d0!2sUltima%20Business%20Center%2C%20Kondhwa%20Budruk%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1695800000000!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="MY SPACE Interior Design Studio Location">
+        </iframe>
+      </div>
+    </div>
+    <div class="contact-form reveal-right">
+      <form id="leadForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Full Name *</label>
+            <input type="text" id="fname" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="fphone">Phone Number *</label>
+            <input type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" name="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="fservice">Service Required *</label>
+          <select id="fservice" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="residential">Residential Interiors</option>
+            <option value="commercial">Commercial Interiors</option>
+            <option value="kitchen">Modular Kitchen</option>
+            <option value="3d">3D Visualisation</option>
+            <option value="turnkey">Turnkey Project</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fbudget">Approximate Budget</label>
+          <select id="fbudget" name="budget">
+            <option value="" disabled selected>Select budget range</option>
+            <option value="under5">Under ₹5 Lakhs</option>
+            <option value="5to10">₹5 – ₹10 Lakhs</option>
+            <option value="10to20">₹10 – ₹20 Lakhs</option>
+            <option value="20to50">₹20 – ₹50 Lakhs</option>
+            <option value="above50">₹50 Lakhs+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fmessage">Tell Us About Your Project</label>
+          <textarea id="fmessage" name="message" rows="4" placeholder="Describe your space, requirements, timeline..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          🚀 Get My Free Consultation
+        </button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-main">MY SPACE</div>
+      <span class="logo-sub">Interior Design Studio</span>
+      <p>Crafting luxury living and working spaces across Pune since 2014. Your vision, our expertise — creating spaces that inspire every day.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+        <a href="https://wa.me/919850200311" class="social-btn" aria-label="WhatsApp">💬</a>
+        <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+        <a href="#" class="social-btn" aria-label="YouTube">📺</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Residential Interiors</a></li>
+        <li><a href="#services">Commercial Interiors</a></li>
+        <li><a href="#services">Modular Kitchen</a></li>
+        <li><a href="#services">3D Design</a></li>
+        <li><a href="#services">Turnkey Projects</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#why">About Us</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Client Reviews</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+919850200311">+91 98502 00311</a></li>
+        <li><a href="https://wa.me/919850200311">WhatsApp Us</a></li>
+        <li style="color:var(--gray); font-size:0.83rem; font-weight:300; line-height:1.6;">Office No: 319, Ultima Business Center, Kondhwa Budruk, Pune</li>
+        <li style="color:var(--gray); font-size:0.83rem; font-weight:300;">Mon–Sat: 10am – 7pm</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 MY SPACE Interior Design Studio. All rights reserved.</p>
+    <p>Designed and Developed by <a href="https://www.skylineitsolutions.com" target="_blank" rel="noopener noreferrer">Skyline IT Solutions</a></p>
+  </div>
+</footer>
+
+<script>
+  // ─── CUSTOM CURSOR ───
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = mx + 'px';
+    cursor.style.top = my + 'px';
+    cursor.style.transform = 'translate(-50%,-50%)';
+  });
+  function animateRing() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    ring.style.transform = `translate(-50%,-50%)`;
+    requestAnimationFrame(animateRing);
+  }
+  animateRing();
+  document.querySelectorAll('a, button, .service-card, .port-item, .why-point').forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursor.style.transform = 'translate(-50%,-50%) scale(2)';
+      ring.style.width = '60px'; ring.style.height = '60px';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursor.style.transform = 'translate(-50%,-50%) scale(1)';
+      ring.style.width = '36px'; ring.style.height = '36px';
+    });
+  });
+
+  // ─── NAVBAR SCROLL ───
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // ─── HAMBURGER ───
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobileMenu() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  // ─── SCROLL REVEAL ───
+  const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        const delay = parseFloat(entry.target.style.transitionDelay) || 0;
+        setTimeout(() => entry.target.classList.add('visible'), delay * 1000);
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObs.observe(el));
+
+  // ─── FILTER BUTTONS ───
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // ─── TESTIMONIALS NAV ───
+  const track = document.getElementById('testiTrack');
+  document.getElementById('testiNext').addEventListener('click', () => {
+    track.scrollBy({ left: 400, behavior: 'smooth' });
+  });
+  document.getElementById('testiPrev').addEventListener('click', () => {
+    track.scrollBy({ left: -400, behavior: 'smooth' });
+  });
+
+  // ─── COUNTER ANIMATION ───
+  function animateCounter(el, target, duration = 1500) {
+    let start = 0;
+    const step = target / (duration / 16);
+    const timer = setInterval(() => {
+      start += step;
+      if (start >= target) { start = target; clearInterval(timer); }
+      el.textContent = Math.floor(start) + (el.dataset.suffix || '');
+    }, 16);
+  }
+  const counterObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const nums = e.target.querySelectorAll('.stat-num');
+        nums.forEach(num => {
+          const raw = num.textContent;
+          const val = parseInt(raw);
+          const suffix = raw.replace(/[0-9]/g, '');
+          num.dataset.suffix = suffix;
+          animateCounter(num, val);
+        });
+        counterObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  const statsEl = document.querySelector('.hero-stats');
+  if (statsEl) counterObs.observe(statsEl);
+
+  // ─── FORM SUBMISSION ───
+  document.getElementById('leadForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name = document.getElementById('fname').value.trim();
+    const phone = document.getElementById('fphone').value.trim();
+    const service = document.getElementById('fservice').value;
+    const msg = document.getElementById('formMsg');
+
+    if (!name) { showMsg('Please enter your full name.', 'error'); return; }
+    if (!phone || !/^[\+\d\s\-]{10,}$/.test(phone)) { showMsg('Please enter a valid phone number.', 'error'); return; }
+    if (!service) { showMsg('Please select a service.', 'error'); return; }
+
+    const submitBtn = this.querySelector('.form-submit');
+    submitBtn.textContent = '✅ Sending...';
+    submitBtn.disabled = true;
+
+    setTimeout(() => {
+      showMsg('🎉 Thank you! Our design consultant will contact you within 2 hours.', 'success');
+      submitBtn.textContent = '✅ Request Submitted!';
+      const waMsg = encodeURIComponent(`Hi MY SPACE! My name is ${name}. Phone: ${phone}. I'm interested in: ${service}. Please get in touch!`);
+      setTimeout(() => { window.open(`https://wa.me/919850200311?text=${waMsg}`, '_blank'); }, 1500);
+    }, 1200);
+  });
+
+  function showMsg(text, type) {
+    const msg = document.getElementById('formMsg');
+    msg.textContent = text;
+    msg.className = 'form-msg ' + type;
+  }
+
+  // ─── SMOOTH SCROLL FOR NAV LINKS ───
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 72;
+        window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+      }
+    });
+  });
+
+  document.addEventListener('contextmenu', event => event.preventDefault());
+  document.onkeydown = function(e) {
+  if (e.keyCode == 123) {
+    return false;
+  }
+  if (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) {
+    return false;
+  }
+  if (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) {
+    return false;
+  }
+}
+</script>
+</body>
+</html>
